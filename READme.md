@@ -2,7 +2,6 @@
 
 **Cours :** Sécurité des applications mobiles  
 **Étudiante :** Chaimaa ELGADAOUI  
-**Objectif :** Extraire le flag caché dans une application Android protégée par des mécanismes anti-root, anti-émulateur et anti-Frida, via une exploitation de la désérialisation SnakeYAML (CVE-2022-1471).
 
 --- 
 ## 1. Environnement de travail
